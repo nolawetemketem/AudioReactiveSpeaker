@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------
+# Unity: generated folders (rebuilt automatically when you open the project)
+# ---------------------------------------------------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+.utmp/
+
+# Builds
+/[Bb]uild/
+/[Bb]uilds/
+*.app
+*.exe
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+
+# Crash / profiler output
+sysinfo.txt
+crashlytics-build.properties
+*.log
+
+# Addressables / streaming build output
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ---------------------------------------------------------------
+# IDEs (Unity regenerates project/solution files on open)
+# ---------------------------------------------------------------
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.booproj
+*.svd
+*.tmp
+.vs/
+.vscode/
+.idea/
+.consulo/
+.gradle/
+ExportedObj/
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# ---------------------------------------------------------------
+# OS junk
+# ---------------------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
